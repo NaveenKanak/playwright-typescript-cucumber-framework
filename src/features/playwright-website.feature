@@ -7,4 +7,4 @@ Feature: Playwright Website
   Scenario: Navigate to Get Started page
     Given I navigate to the Playwright website
     When I click the "Get started" link
-    Then I should see the "Installation" heading
+    Then I should see the "Installation2" heading
